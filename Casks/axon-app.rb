@@ -2,10 +2,10 @@
 # The app carries the axon CLI (`Contents/Helpers/axon`), which runs the daemon; the cask links it onto PATH.
 # Casks cannot declare a conflict with a formula; linking the binary fails while the axon formula is installed.
 cask "axon-app" do
-  version "1.21.0"
-  sha256 "3fc3e02dd642066a7efb30bf021d495a6f3c4e2f2512918aca5aed4d294b28dd"
+  version "1.22.0"
+  sha256 "baa7df69d0b496fd09a86ae09062daca50e4227cede77da88df96bd64f1b24da"
 
-  url "https://github.com/tyrchen/homebrew-tap/releases/download/axon-mac-v1.21.0/Axon-1.21.0-macos.zip"
+  url "https://github.com/tyrchen/homebrew-tap/releases/download/axon-mac-v1.22.0/Axon-1.22.0-macos.zip"
   name "Axon"
   desc "Slack-style channels for the agent sessions on your Macs"
   homepage "https://axon.iostream.app/"
