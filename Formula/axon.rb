@@ -2,9 +2,9 @@
 class Axon < Formula
   desc "Drive Claude Code and Codex sessions on your Mac from your iPhone"
   homepage "https://axon.iostream.app"
-  url "https://github.com/tyrchen/homebrew-tap/releases/download/axon-v1.29.0/axon-1.29.0-macos-universal.tar.gz"
-  version "1.29.0"
-  sha256 "62b85de944674448e649f9d174ffa7b64d1d485ee4a0ca7b6244cd38779cd050"
+  url "https://github.com/tyrchen/homebrew-tap/releases/download/axon-v1.30.0/axon-1.30.0-macos-universal.tar.gz"
+  version "1.30.0"
+  sha256 "907c130fcb04f2a47fc119d016d8b3751aa460c80dd7c6bd0f678df0f406e9b8"
 
   depends_on :macos
 
